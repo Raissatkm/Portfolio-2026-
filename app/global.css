@@ -1,0 +1,33 @@
+
+:root {
+    --primary: #3F51B5;
+    --bg: #171B35;
+    --text: #FFFFFF;
+
+
+
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+body{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+body{
+    font-family: sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+}
