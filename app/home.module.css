@@ -1,6 +1,6 @@
 .homeScreen {
     background-size: cover;
-    background-position: center;
+    background-position: center center;
     padding-top: 40px;
     padding-left: 13px;
     padding-right: 13px;
@@ -8,9 +8,20 @@
 
 @media (min-width: 600px) {
   .homeScreen{
-    background: url("/img/bg.jpg");
+    background-image: url("./public/img/bg.jpg");
     padding-top: 50px;
     padding-left: 10%;
     padding-left: 10%;
   }
 }
+
+.container {}
+
+
+ @media (min-width: 600px) {
+    .container{
+      max-width: 350;
+    }
+  }
+
+

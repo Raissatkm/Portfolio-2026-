@@ -1,5 +1,9 @@
+import Link from "next/link"
+
+
 export function AluraQuizLogo(){
     return(
+<Link href="/">
     <svg width="135" height="67" viewBox="0 0 135 67" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g clip-path="url(#clip0_19035_367)">
          <mask id="path-1-outside-1_19035_367" maskUnits="userSpaceOnUse" x="2" y="2" width="110" height="50" fill="black">
@@ -21,6 +25,6 @@ export function AluraQuizLogo(){
         </clipPath>
      </defs>
     </svg>
-
+    </Link>
     )
 }

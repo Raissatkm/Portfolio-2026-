@@ -4,11 +4,7 @@
     border-radius: 4px;
 }   
 
-@media (min-width: 600px) {
-  .car{
-    max-width: 350px;
-  }
-}
+
 .cardHeader {
     padding: 18px 33px;
     background-color: var(--primary);
@@ -23,4 +19,10 @@
 
 .cardBody > * {
   font-size: 14px;
+}
+
+.cardBody > h1{
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
 }
