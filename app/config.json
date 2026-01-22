@@ -8,7 +8,19 @@
         "2019",
         "2015",
         "2008"
-      ]
+      ],
+      "answer": "3"
+    },
+    {
+      "title": "Qual editor de codigo o Tony Stark usa?",
+      "description": "Considere somente os filmes novos da Marvel",
+      "alternatives": [
+        "Vs code",
+        "Intellij",
+        "Holograma magico",
+        "2008"
+      ],
+      "answer": "0"
     }
   ]
 }
